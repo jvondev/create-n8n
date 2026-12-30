@@ -4,7 +4,7 @@
 
 # create-n8n
 
-**The official scaffolding tool for modular n8n workflow projects.**
+**A modern scaffolding tool for modular n8n workflow projects.**
 
 `create-n8n` generates a native, production-ready directory structure for building n8n workflows as code, powered by the flat8n compiler.
 
